@@ -33,4 +33,6 @@ The experiment runs four synthetic workload profiles: burst, ramp, decline and o
 
 A lower resource cost is not necessarily a better result. A policy that leaves jobs unserved can appear inexpensive if the evaluation ignores the queue. Conversely, an aggressive policy can eliminate most backlog at an unnecessarily high capacity cost. The comparison should be read in terms of these trade-offs, not a universal ranking.
 
+The [observed experimental results](docs/results.md) discuss why lower model cost does not necessarily imply better service quality, particularly under ramp demand.
+
 See [experimental methodology](docs/experiments.md) for interpretation and limitations. No external dependencies or cloud resources are required.
